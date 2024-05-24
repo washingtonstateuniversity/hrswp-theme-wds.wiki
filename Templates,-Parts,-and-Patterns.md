@@ -4,9 +4,10 @@ Templates are basically wrappers for template parts, patterns, and standalone bl
 
 ## Template parts
 
-Template parts are sections of content that can be used in templates. Use template parts for often-reused template components where:
+Template parts are sections of content that can be used in templates. Importantly, template parts provide their own element wrapper and updating one will update all instances of it. Use template parts for often-reused template components that:
 
-* You want the content to sync across the site (change once, change everywhere). If you want to be able to change the content on a per-page basis, then consider using a pattern instead.
+* Are not located in the content area of a page/post.
+* Should sync across the site (change once, change everywhere). If you want to be able to change the content on a per-page basis, then consider using a pattern instead.
 
 They should:
 
@@ -15,8 +16,12 @@ They should:
 
 ## Patterns
 
+Patterns are collections of blocks that can be inserted at either the template or post/page content level. Importantly, patterns are not persistent and will **not** sync across instances. They are best for commonly used sections in a page, but are also useful as full-page page layout suggestions and for template sections that require PHP functionality.
+
 Hidden patterns:
 
 Page template patterns:
+
+Block patterns:
 
 Standard patterns:
