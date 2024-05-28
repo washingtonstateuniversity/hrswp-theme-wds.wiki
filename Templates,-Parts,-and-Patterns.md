@@ -22,7 +22,7 @@ Patterns are collections of blocks that can be inserted at either the template o
 * **Contextual patterns** are displayed in the block transform menu as options to convert a block or set of blocks into a defined pattern. The content of the block(s) is preserved in the content of the pattern. WPEngine has a good article about [how contextual patterns can work](https://wpengine.com/builders/wordpress-contextual-patterns/).
 * **Page patterns** appear in a modal that appears when a user creates a new page. They allow defining a full set of blocks that make a predefined page layout. Users can choose to start from scratch, but a page layout can provide a consistent starting point. They can also be tied to a specific post type.
 * **Post type patterns** only appear as an option on the defined post type. These can be combined with page patterns to provide layouts tuned to specific post types.
-* **Hidden patterns** do not show up as an option in the editor. They must be added programmatically but are useful for components that shouldn't be directly used by users but that should __not__ sync and/or require PHP.
+* **Hidden patterns** do not show up as an option in the editor. They must be added programmatically but are useful for components that shouldn't be directly used by users but that should _not_ sync and/or require PHP.
 
 ## Links
 
