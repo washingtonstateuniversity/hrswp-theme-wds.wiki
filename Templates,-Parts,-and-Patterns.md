@@ -26,7 +26,9 @@ Patterns are collections of blocks that can be inserted at either the template o
 
 ## Links
 
+* [Templates - WP Developer Resources](https://developer.wordpress.org/themes/templates/templates/)
+* [Template Parts - WP Developer Resources](https://developer.wordpress.org/themes/templates/template-parts/)
+* [Block Template Parts - 10up Gutenberg Best Practices](https://gutenberg.10up.com/reference/Themes/block-template-parts)
 * [Patterns - WP Block Editor Handbook](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-patterns/)
 * [Introduction to Patterns - WP Developer Resources](https://developer.wordpress.org/themes/patterns/introduction-to-patterns/)
 * [Block Patterns - 10up Gutenberg Best Practices](https://gutenberg.10up.com/reference/Blocks/block-patterns)
-* [Block Template Parts - 10up Gutenberg Best Practices](https://gutenberg.10up.com/reference/Themes/block-template-parts)
