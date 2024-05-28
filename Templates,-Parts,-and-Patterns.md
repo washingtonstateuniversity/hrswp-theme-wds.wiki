@@ -18,7 +18,7 @@ They should:
 
 Patterns are collections of blocks that can be inserted at either the template or post/page content level. Importantly, patterns are not persistent and will **not** sync across instances. They are best for commonly used sections in a page, but are also useful as full-page page layout suggestions and for template sections that require PHP functionality.
 
-* Standard patterns: show up in the editor pattern inserter for users to place wherever they want them in post/page content. They can also be manually added to templates or template parts. Once added they behave like regular blocks. They retain no connection to the pattern and can be changed in any way (depending on [https://developer.wordpress.org/block-editor/how-to-guides/curating-the-editor-experience/block-locking/](locking))
+* Standard patterns: show up in the editor pattern inserter for users to place wherever they want them in post/page content. They can also be manually added to templates or template parts. Once added they behave like regular blocks. They retain no connection to the pattern and can be changed in any way (depending on [locking](https://developer.wordpress.org/block-editor/how-to-guides/curating-the-editor-experience/block-locking/))
 
 * Contextual patterns: 
 
