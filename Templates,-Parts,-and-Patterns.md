@@ -1,12 +1,14 @@
-## Templates
-
-Templates are basically wrappers for template parts, patterns, and standalone blocks. They provide the overarching structure of each page and are selected conditionally based on the WordPress template loader. They can also be manually selected on page-by-page basis from the editor.
+## Choosing content organization
 
 |            |**Template**   |**Template Part**  |**Pattern**               |**Synced Pattern** |
 |------------|---------------|-------------------|--------------------------|-------------------|
 |**Use**     |Site structure |Site structure     |Local or site content     |Local content      |
 |**Syncing** |Synced         |Synced             |Un-synced                 |Synced             |
 |**Example** |Page           |Header             |Call to action            |Contact info       |
+
+## Templates
+
+Templates are basically wrappers for template parts, patterns, and standalone blocks. They provide the overarching structure of each page and are selected conditionally based on the WordPress template loader. They can also be manually selected on page-by-page basis from the editor.
 
 ## Template parts
 
