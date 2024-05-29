@@ -2,6 +2,12 @@
 
 Templates are basically wrappers for template parts, patterns, and standalone blocks. They provide the overarching structure of each page and are selected conditionally based on the WordPress template loader. They can also be manually selected on page-by-page basis from the editor.
 
+|        |Template       |Template Part  |Pattern               |Synced Pattern |
+|--------|---------------|---------------|----------------------|---------------|
+|Use     |Site structure |Site structure |Local or site content |Local content  |
+|Syncing |Synced         |Synced         |Un-synced             |Synced         |
+|Example |Page           |Header         |Call to action        |Contact info   |
+
 ## Template parts
 
 Template parts are sections of content that can be used in templates. Importantly, template parts provide their own element wrapper and updating one will update all instances of it. Use template parts for often-reused template components that:
@@ -24,12 +30,6 @@ Patterns are collections of blocks that can be inserted at either the template o
 * **Page patterns** appear in a modal that appears when a user creates a new page. They allow defining a full set of blocks that make a predefined page layout. Users can choose to start from scratch, but a page layout can provide a consistent starting point. They can also be tied to a specific post type.
 * **Post type patterns** only appear as an option on the defined post type. These can be combined with page patterns to provide layouts tuned to specific post types.
 * **Hidden patterns** do not show up as an option in the editor. They must be added programmatically but are useful for components that shouldn't be directly used by users but that should _not_ sync and/or require PHP.
-
-|        |Template       |Template Part  |Pattern               |Synced Pattern |
-|--------|---------------|---------------|----------------------|---------------|
-|Use     |Site structure |Site structure |Local or site content |Local content  |
-|Syncing |Synced         |Synced         |Un-synced             |Synced         |
-|Example |Page           |Header         |Call to action        |Contact info   |
 
 ## Links
 
