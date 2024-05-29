@@ -25,6 +25,11 @@ Patterns are collections of blocks that can be inserted at either the template o
 * **Post type patterns** only appear as an option on the defined post type. These can be combined with page patterns to provide layouts tuned to specific post types.
 * **Hidden patterns** do not show up as an option in the editor. They must be added programmatically but are useful for components that shouldn't be directly used by users but that should _not_ sync and/or require PHP.
 
+|Thing  | Thing 2 | Other |
+|-------|---------|-------|
+|More   |23.994   |sdfhsd |
+|asdklf |234      |sdjk   |
+
 ## Links
 
 * [Templates - WP Developer Resources](https://developer.wordpress.org/themes/templates/templates/)
