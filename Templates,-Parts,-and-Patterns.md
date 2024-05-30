@@ -26,6 +26,8 @@ They should:
 
 Patterns are collections of blocks that can be inserted at either the template or post/page content level. Importantly, patterns are not persistent and will **not** sync across instances. They are best for commonly used sections in a page, but are also useful as full-page page layout suggestions and for template sections that require PHP functionality ([with some limitations](https://developer.wordpress.org/themes/patterns/using-php-in-patterns/); pattern PHP triggers on the `init` hook).
 
+In order for a pattern to behave as if its synced it should be placed in a template part, basically as a wrapper.
+
 * **Standard patterns** show up in the editor pattern inserter for users to place wherever they want them in post/page content. They can also be manually added to templates or template parts. Once added they behave like regular blocks. They retain no connection to the pattern and can be changed in any way (depending on [pattern locking](https://developer.wordpress.org/block-editor/how-to-guides/curating-the-editor-experience/block-locking/))
 * **Synced patterns** behave like standard patterns and can be placed from the inserter but, unlike standard patterns, when one is edited they updated everywhere on the site. They require a `ref` ID and can only be saved locally so they are not as useful in templating.
 * **Contextual patterns** are displayed in the block transform menu as options to convert a block or set of blocks into a defined pattern. The content of the block(s) is preserved in the content of the pattern. WPEngine has a good article about [how contextual patterns can work](https://wpengine.com/builders/wordpress-contextual-patterns/).
